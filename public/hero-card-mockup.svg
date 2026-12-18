@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" style="display:block;width:min(100vw, 133.333vh, 1600px);height:auto;margin:0 auto">
+  <defs>
+    <filter id="card-shadow" x="18" y="24" width="1564" height="1152" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14"/>
+      <feOffset dy="10"/>
+      <feColorMatrix values="0 0 0 0 0.19 0 0 0 0 0.23 0 0 0 0 0.20 0 0 0 .11 0"/>
+      <feBlend in2="SourceGraphic" result="shadow"/>
+      <feBlend in="SourceGraphic" in2="shadow" result="shape"/>
+    </filter>
+    <filter id="portrait-shadow" x="390" y="40" width="830" height="1120" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#303B34" flood-opacity=".14"/>
+    </filter>
+    <clipPath id="card-clip">
+      <rect x="48" y="48" width="1504" height="1104" rx="38"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1600" height="1200" fill="#F7F3EC"/>
+  <rect x="48" y="48" width="1504" height="1104" rx="38" fill="#DCE7D9" stroke="#AAB9A8" stroke-width="1.5" filter="url(#card-shadow)"/>
+
+  <g clip-path="url(#card-clip)">
+    <circle cx="805" cy="610" r="372" fill="#E5EDE2"/>
+    <circle cx="805" cy="610" r="372" stroke="#91AA96" stroke-opacity=".42" stroke-width="1.5"/>
+    <circle cx="805" cy="610" r="326" stroke="#91AA96" stroke-opacity=".34" stroke-width="1"/>
+    <circle cx="805" cy="610" r="278" stroke="#F7F3EC" stroke-opacity=".8" stroke-width="1"/>
+
+    <path d="M1064 289C1209 298 1301 390 1353 531C1408 678 1451 756 1588 783" stroke="#91AA96" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M1044 323C1195 349 1279 447 1323 576C1375 729 1447 823 1592 843" stroke="#F7F3EC" stroke-opacity=".9" stroke-width="1.2"/>
+    <path d="M544 287C399 384 360 509 390 656" stroke="#91AA96" stroke-opacity=".36" stroke-width="1.2"/>
+
+    <circle cx="1330" cy="914" r="202" fill="#D4E1D3" fill-opacity=".72"/>
+    <circle cx="1330" cy="914" r="202" stroke="#91AA96" stroke-opacity=".48" stroke-width="1.4"/>
+    <circle cx="1330" cy="914" r="158" stroke="#F7F3EC" stroke-opacity=".9" stroke-width="1.4"/>
+    <circle cx="1330" cy="914" r="111" fill="#E6EDE3" fill-opacity=".78"/>
+    <circle cx="1330" cy="914" r="111" stroke="#91AA96" stroke-opacity=".34" stroke-width="1.2"/>
+    <path d="M1087 1071C1171 1021 1209 952 1215 866C1221 784 1273 730 1357 717" stroke="#91AA96" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M1117 1115C1232 1072 1301 1008 1331 922C1362 835 1436 783 1531 787" stroke="#F7F3EC" stroke-opacity=".95" stroke-width="1.4"/>
+
+    <image
+      x="485"
+      y="74"
+      width="635"
+      height="1068"
+      href="images/profile-transparent.png"
+      preserveAspectRatio="xMidYMid meet"
+      filter="url(#portrait-shadow)"
+    />
+
+    <rect x="140" y="842" width="204" height="39" rx="19.5" fill="#F7F3EC" fill-opacity=".82" stroke="#91AA96" stroke-opacity=".5"/>
+    <text x="242" y="867" fill="#46554A" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" letter-spacing=".7" text-anchor="middle">
+      Engineering Student
+    </text>
+    <text x="140" y="936" fill="#303B34" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="400" letter-spacing="-1.1">
+      Muhammad Abyan Riugha
+    </text>
+    <text x="140" y="984" fill="#536257" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" letter-spacing=".15">
+      Building ideas into digital experiences.
+    </text>
+    <path d="M140 1024H462" stroke="#91AA96" stroke-opacity=".76" stroke-width="1.2"/>
+  </g>
+
+  <text x="140" y="137" fill="#303B34" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="2.3">
+    SMK TARUNA BHAKTI · RPL
+  </text>
+  <path d="M530 130H1277" stroke="#91AA96" stroke-opacity=".58" stroke-width="1.2"/>
+  <text x="1304" y="137" fill="#46554A" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" letter-spacing="2.1">
+    01 / 01
+  </text>
+
+  <rect x="1356" y="166" width="148" height="58" rx="29" fill="#303B34" fill-opacity=".88"/>
+  <rect x="1350" y="160" width="148" height="58" rx="29" fill="#FBFAF7" stroke="#D3DDD1" stroke-width="1"/>
+  <text x="1421" y="195" fill="#303B34" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.8" text-anchor="middle">
+    EXPLORE ↗
+  </text>
+</svg>

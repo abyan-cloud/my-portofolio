@@ -1,0 +1,36 @@
+export type Language = "en" | "id";
+
+export type HomepageContent = {
+  eyebrow: string;
+  title: readonly string[];
+  introduction: string;
+  profileLabel: string;
+  heroRegionLabel: string;
+  readyToPlay: string;
+  identity: string;
+  availability: string;
+  heroCta: string;
+  scrollCue: string;
+  profileRole: string;
+  profileTagline: string;
+  exploreLabel: string;
+  exploreAriaLabel: string;
+  stickerReadyStatus: string;
+  stickerKeyboardStatus: string;
+  stickerRestStatus: string;
+  aboutIndexLabel: string;
+  aboutEyebrow: string;
+  aboutTitle: readonly [string, string];
+  aboutDecoration: readonly [string, string];
+  aboutCopy: string;
+  educationLabel: string;
+  educationProgram: string;
+  educationStatus: string;
+  experienceLabel: string;
+  experienceTitle: string;
+  experienceOrganization: string;
+  experienceStatus: string;
+  aboutRevealOpen: string;
+  aboutRevealClose: string;
+  aboutNote: string;
+};

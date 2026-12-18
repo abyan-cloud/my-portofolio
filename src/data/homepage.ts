@@ -1,0 +1,90 @@
+import type { HomepageContent } from "@/types/homepage";
+import type { Language } from "@/types/homepage";
+
+export const homepageContent: Record<Language, HomepageContent> = {
+  en: {
+    eyebrow: "Interactive Portfolio / 01",
+    title: [
+      "Building meaningful",
+      "digital experiences",
+      "through thoughtful design and development.",
+    ],
+    introduction:
+      "Exploring web development through hands-on projects, structured interfaces, and user-centered experiences.",
+    profileLabel: "SMK TARUNA BHAKTI · RPL",
+    heroRegionLabel: "Hero exploration area",
+    readyToPlay: "Ready to play.",
+    identity: "Web Developer · Software Engineering Student",
+    availability: "Open to Opportunities",
+    heroCta: "Explore my story",
+    scrollCue: "Scroll to continue",
+    profileRole: "Engineering Student",
+    profileTagline: "Building ideas into digital experiences.",
+    exploreLabel: "EXPLORE",
+    exploreAriaLabel: "Explore my story. Drag to move or use the arrow keys.",
+    stickerReadyStatus: "Ready to play.",
+    stickerKeyboardStatus: "Sticker moved with the keyboard.",
+    stickerRestStatus: "Sticker returned with a spring.",
+    aboutIndexLabel: "ABOUT",
+    aboutEyebrow: "A little about me",
+    aboutTitle: ["Thoughtfully designed.", "Purposefully built."],
+    aboutDecoration: ["still", "becoming"],
+    aboutCopy:
+      "I’m Muhammad Abyan Riugha, a Software Engineering student at SMK Taruna Bhakti focused on web application development. I’m interested in building functional, well-structured interfaces and making user journeys feel clear and comfortable.\n\nDuring my internship with Kominfo’s ASTIK Division, I handled end-to-end development of RW KITA—from frontend and backend to system integration. I also contributed to quality assurance testing for a government AI service and several websites, documenting bugs and preparing test reports.\n\nOutside my internship, I designed and developed StagePass, a personal event-ticketing project that is still being refined.\n\nI’m continuing to deepen my web development skills and am open to professional opportunities and collaborations in web development.",
+    educationLabel: "Education",
+    educationProgram: "Software Engineering (RPL)",
+    educationStatus: "Currently Studying · Expected Graduation: 2027",
+    experienceLabel: "Experience",
+    experienceTitle: "Internship",
+    experienceOrganization: "Kominfo · ASTIK Division",
+    experienceStatus: "Ongoing · 27 July 2026 — 27 January 2027",
+    aboutRevealOpen: "Open a short note",
+    aboutRevealClose: "Close note",
+    aboutNote:
+      "My focus includes web application development, functional interfaces, application architecture, and user experience.",
+  },
+  id: {
+    eyebrow: "Portofolio Interaktif / 01",
+    title: [
+      "Membangun pengalaman",
+      "digital yang bermakna",
+      "melalui perancangan dan",
+      "pengembangan yang matang.",
+    ],
+    introduction:
+      "Mengeksplorasi pengembangan web melalui proyek nyata, antarmuka yang terstruktur, dan pengalaman yang berorientasi pada pengguna.",
+    profileLabel: "SMK TARUNA BHAKTI · RPL",
+    heroRegionLabel: "Area eksplorasi hero",
+    readyToPlay: "Siap dimainkan.",
+    identity: "Pengembang Web · Siswa Rekayasa Perangkat Lunak",
+    availability: "Terbuka terhadap Peluang",
+    heroCta: "Masuk ke dalam cerita",
+    scrollCue: "Gulir untuk melanjutkan",
+    profileRole: "Siswa Rekayasa Perangkat Lunak",
+    profileTagline: "Mengubah ide menjadi pengalaman digital.",
+    exploreLabel: "JELAJAHI",
+    exploreAriaLabel: "Jelajahi cerita saya. Geser untuk memindahkan atau gunakan tombol panah.",
+    stickerReadyStatus: "Siap dimainkan.",
+    stickerKeyboardStatus: "Sticker digeser dengan keyboard.",
+    stickerRestStatus: "Sticker kembali dengan gerakan pegas.",
+    aboutIndexLabel: "TENTANG",
+    aboutEyebrow: "Tentang saya",
+    aboutTitle: ["Dirancang dengan cermat.", "Dibangun dengan tujuan."],
+    aboutDecoration: ["terus", "bertumbuh"],
+    aboutCopy:
+      "Saya Muhammad Abyan Riugha, siswa Rekayasa Perangkat Lunak di SMK Taruna Bhakti yang berfokus pada pengembangan aplikasi web. Saya tertarik merancang antarmuka yang fungsional dan terstruktur, sekaligus memastikan alur pengguna terasa jelas dan nyaman.\n\nSelama Praktik Kerja Lapangan di Divisi ASTIK Kominfo, saya menangani keseluruhan pengembangan RW KITA—mulai dari frontend dan backend hingga integrasi sistem. Saya juga terlibat dalam Quality Assurance Testing pada layanan AI pemerintah dan sejumlah website, termasuk mencatat bug dan menyusun laporan hasil pengujian.\n\nDi luar PKL, saya merancang dan mengembangkan StagePass, personal project event ticketing yang masih dalam proses penyempurnaan.\n\nSaat ini saya terus memperdalam web development dan terbuka pada peluang profesional maupun kolaborasi di bidang pengembangan web.",
+    educationLabel: "Pendidikan",
+    educationProgram: "Rekayasa Perangkat Lunak (RPL)",
+    educationStatus: "Sedang menempuh pendidikan · Lulus: 2027",
+    experienceLabel: "Pengalaman",
+    experienceTitle: "Praktik Kerja Lapangan",
+    experienceOrganization: "Kominfo · Divisi ASTIK",
+    experienceStatus: "Berlangsung · 27 Juli 2026 — 27 Januari 2027",
+    aboutRevealOpen: "Buka catatan kecil",
+    aboutRevealClose: "Tutup catatan",
+    aboutNote:
+      "Fokus saya mencakup pengembangan aplikasi web, antarmuka fungsional, arsitektur aplikasi, dan pengalaman pengguna.",
+  },
+};
+
+export const marqueeWords = ["PLAY", "BUILD", "WONDER", "REPEAT"] as const;
