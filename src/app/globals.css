@@ -234,6 +234,10 @@ a {
   min-width: 0;
 }
 
+.hero-copy > .eyebrow::before {
+  display: none;
+}
+
 .hero-identity-name {
   margin: clamp(1.25rem, 2.4vw, 2rem) 0 0.35rem;
   color: var(--teks);
@@ -457,7 +461,7 @@ a {
 
 .profile-photo {
   object-fit: contain;
-  object-position: center;
+  object-position: center bottom;
   filter: drop-shadow(0 0.7rem 0.8rem rgb(35 48 39 / 12%));
 }
 
@@ -466,7 +470,7 @@ a {
   right: auto;
   bottom: 6%;
   left: 6%;
-  width: 42%;
+  width: min(56%, 24rem);
   display: grid;
   justify-items: start;
   gap: 0.4rem;
@@ -483,6 +487,7 @@ a {
   font-size: 0.61rem;
   font-weight: 600;
   line-height: 1.2;
+  white-space: nowrap;
 }
 
 .profile-stage-name {
@@ -2464,6 +2469,13 @@ a {
   }
 }
 
+@media (max-width: 1100px) {
+  .profile-photo-frame {
+    left: 48%;
+    width: 48%;
+  }
+}
+
 @media (max-width: 850px) {
   .hero-section {
     min-height: auto;
@@ -2565,6 +2577,11 @@ a {
     padding-left: 1rem;
   }
 
+  .profile-photo-frame {
+    left: 58%;
+    width: 38%;
+  }
+
   .hero-rules {
     right: 1rem;
     left: 1rem;
@@ -2619,7 +2636,8 @@ a {
 
   .draggable-sticker-wrap {
     top: 2.9rem;
-    right: 0.75rem;
+    right: auto;
+    left: 1rem;
   }
 
   .draggable-sticker {
